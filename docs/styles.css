@@ -1,0 +1,16 @@
+/* Change all slides */
+.reveal h1 {
+  color: #8ed219;
+  font-size: 1.1em !important;
+}
+
+.reveal p, .reveal .slide ul li, .reveal .slide ol li {
+  font-size: 0.9em !important;
+}
+
+/* Change slide background */
+
+/* Highlight strong text */
+.reveal strong {
+  color: #c0392b;
+}
