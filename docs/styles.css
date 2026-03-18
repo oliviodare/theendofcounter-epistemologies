@@ -5,7 +5,7 @@
 }
 
 .reveal p, .reveal .slide ul li, .reveal .slide ol li {
-  font-size: 0.9em !important;
+  font-size:0.7em;
 }
 
 /* Change slide background */
